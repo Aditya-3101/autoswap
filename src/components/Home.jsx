@@ -103,7 +103,7 @@ export const Home = () => {
         </div>
         <div className="hero-img-container">
           <img
-            src="https://i.imgur.com/P1AYuRW.png"
+            src="https://res.cloudinary.com/dzdu2gw3u/image/upload/v1796411073/undefined_-_Imgur_xz9aqi.webp"
             alt="hero-cover"
             className="hero-car"
           />

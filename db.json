@@ -15,7 +15,7 @@
             "weekly": "₹4800 - ₹7200",
             "monthly": "₹18000 - ₹25000"
           },
-          "imageURL": "https://i.ibb.co/fYbCDZN/image-4.png"
+          "imageURL": "https://res.cloudinary.com/dzdu2gw3u/image/upload/v1796531591/image-4_caqmiy.webp"
         }
       ]
     },
@@ -34,7 +34,7 @@
             "weekly": "₹5400 - ₹7800",
             "monthly": "₹20000 - ₹28000"
           },
-          "imageURL": "https://i.ibb.co/wgxF55V/i20-exterior-right-front-three-quarter-7-removebg-preview.png"
+          "imageURL": "https://res.cloudinary.com/dzdu2gw3u/image/upload/v1796531654/i20-exterior-right-front-three-quarter-7-removebg-preview_sw91xi.webp"
         }
       ]
     },
@@ -53,7 +53,7 @@
             "weekly": "₹7200 - ₹9000",
             "monthly": "₹25000 - ₹32000"
           },
-          "imageURL": "https://i.ibb.co/rwKMrpp/a11d4d8c1fde1134f0d56a9b1ca02da5.png"
+          "imageURL": "https://res.cloudinary.com/dzdu2gw3u/image/upload/v1796531722/a11d4d8c1fde1134f0d56a9b1ca02da5_mpbfmb.webp"
         }
       ]
     },
@@ -72,7 +72,7 @@
             "weekly": "₹9000 - ₹12000",
             "monthly": "₹35000 - ₹45000"
           },
-          "imageURL": "https://i.ibb.co/28XX2p2/Toyota-Innova-Crysta-Limited-Edition-1662351501034-1662351501149-1662351501149.png"
+          "imageURL": "https://res.cloudinary.com/dzdu2gw3u/image/upload/v1796531794/Toyota-Innova-Crysta-Limited-Edition-1662351501034-1662351501149-1662351501149_q9zesi.webp"
         },
         {
           "id": 5,
@@ -86,7 +86,7 @@
             "weekly": "₹12000 - ₹15000",
             "monthly": "₹55000 - ₹65000"
           },
-          "imageURL": "https://i.ibb.co/GTLS1Sq/zw-fortuner-trd-1.png"
+          "imageURL": "https://res.cloudinary.com/dzdu2gw3u/image/upload/v1796531903/zw-fortuner-trd-1_kdoxhw.webp"
         }
       ]
     }
@@ -108,7 +108,7 @@
         "weekly": 5200,
         "monthly": 19500
       },
-      "imageURL": "https://i.ibb.co/qWhd8Xg/image-4-removebg-preview.png"
+      "imageURL": "https://res.cloudinary.com/dzdu2gw3u/image/upload/v1796531591/image-4_caqmiy.webp"
     },
     {
       "id": 2,
@@ -126,7 +126,7 @@
         "weekly": 6000,
         "monthly": 24500
       },
-      "imageURL": "https://i.ibb.co/wgxF55V/i20-exterior-right-front-three-quarter-7-removebg-preview.png"
+      "imageURL": "https://res.cloudinary.com/dzdu2gw3u/image/upload/v1796531654/i20-exterior-right-front-three-quarter-7-removebg-preview_sw91xi.webp"
     },
     {
       "id": 3,
@@ -144,7 +144,7 @@
         "weekly": 8000,
         "monthly": 30000
       },
-      "imageURL": "https://i.ibb.co/rwKMrpp/a11d4d8c1fde1134f0d56a9b1ca02da5.png"
+      "imageURL": "https://res.cloudinary.com/dzdu2gw3u/image/upload/v1796531722/a11d4d8c1fde1134f0d56a9b1ca02da5_mpbfmb.webp"
     },
     {
       "id": 4,
@@ -162,7 +162,7 @@
         "weekly": 11000,
         "monthly": 40000
       },
-      "imageURL": "https://i.ibb.co/28XX2p2/Toyota-Innova-Crysta-Limited-Edition-1662351501034-1662351501149-1662351501149.png"
+      "imageURL": "https://res.cloudinary.com/dzdu2gw3u/image/upload/v1796531794/Toyota-Innova-Crysta-Limited-Edition-1662351501034-1662351501149-1662351501149_q9zesi.webp"
     },
     {
       "id": 5,
@@ -180,7 +180,7 @@
         "weekly": 16000,
         "monthly": 55000
       },
-      "imageURL": "https://i.ibb.co/GTLS1Sq/zw-fortuner-trd-1.png"
+      "imageURL": "https://res.cloudinary.com/dzdu2gw3u/image/upload/v1796531903/zw-fortuner-trd-1_kdoxhw.webp"
     }
   ]
 }

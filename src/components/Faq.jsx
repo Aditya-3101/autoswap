@@ -28,7 +28,7 @@ export const Faq = () => {
       </div>
       <div className="promo-mobile-app">
         <img
-          src="https://files.catbox.moe/ccbsdj.png"
+          src="https://res.cloudinary.com/dzdu2gw3u/image/upload/v1796532163/ccbsdj_wfdtyl.webp"
           alt="mobile-cover"
         />
       </div>
